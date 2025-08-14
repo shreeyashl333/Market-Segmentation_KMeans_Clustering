@@ -69,17 +69,3 @@ _Auto-extracted from the notebook and organized for clarity._
 - Validate segments with **A/B tests** or **uplift modeling** in campaigns.
 - Build a **dashboard** (e.g., **Streamlit**) to explore segments interactively.
 
----
-
-## 🚀 How to Run
-```bash
-git clone https://github.com/yourusername/Market-Segmentation.git
-cd Market-Segmentation
-pip install -r requirements.txt
-jupyter notebook MarketSegmentation.ipynb
-```
-
----
-
-## 📜 License
-MIT License
